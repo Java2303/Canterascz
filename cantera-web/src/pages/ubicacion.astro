@@ -1,4 +1,5 @@
 ---
+import Img from '../components/Img.astro';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import PageHero from '../components/PageHero.astro';
@@ -14,7 +15,7 @@ import { site } from '../data/site';
     </div>
     <div class="flex flex-col justify-between gap-10 md:col-span-2">
       <div>
-        <img src="img/demolayscz.png" alt="DeMolay Santa Cruz" loading="lazy" class="mb-8 h-16 w-auto object-contain" />
+        <Img src="img/demolayscz.png" sizes="64px" alt="DeMolay Santa Cruz" loading="lazy" class="mb-8 h-16 w-auto object-contain" />
         <SectionHeader title="Campamento DeMolay Santa Cruz" />
         <p data-reveal class="type-lede mt-6 text-ink-600">El Campamento de Santa Cruz es el punto estratégico para el Capítulo Cantera #75024. Aquí se fomenta el liderazgo, la hermandad y los valores que caracterizan a nuestra Orden en Bolivia y Latinoamérica.</p>
         <p data-reveal data-delay="80" class="type-lede mt-4 text-ink-600">Estamos orgullosos de pertenecer a esta gran familia y de llevar adelante nuestras actividades en este emblemático lugar, un espacio dedicado al crecimiento y la fraternidad.</p>

@@ -1,4 +1,6 @@
 ---
+import Img from '../components/Img.astro';
+import { full } from '../lib/images';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import PageHero from '../components/PageHero.astro';
@@ -29,7 +31,7 @@ const milestones = [
     <figure data-reveal data-delay="80" class="mx-auto w-full max-w-sm overflow-hidden rounded-4xl bg-ink-950 shadow-(--shadow-float) ring-1 ring-black/5">
       <video
         src="img/videocampeonato.mp4"
-        poster="img/campeonato2025-2.jpg"
+        poster={full('img/campeonato2025-2.jpg')}
         width="480"
         height="848"
         muted
@@ -67,12 +69,12 @@ const milestones = [
   <section class="mx-auto max-w-7xl px-5 py-24 md:px-8 md:py-32">
     <SectionHeader eyebrow="Símbolos de nuestra pasión" title="Nuestro escudo" text="Cuatro estrellas por nuestros campeonatos, la cruz de la Orden y los colores que defendemos con honor." />
     <div class="mt-12 grid gap-6 md:mt-16 md:grid-cols-2">
-      <figure data-reveal class="group relative aspect-[4/3] cursor-zoom-in overflow-hidden rounded-4xl shadow-(--shadow-raised) transition-shadow duration-300 hover:shadow-(--shadow-float)" data-press="0.985" data-lightbox-src="img/campeonato2025-1.jpg" data-lightbox-title="Celebración del Campeonato">
-        <img src="img/campeonato2025-1.jpg" alt="Celebración del Campeonato" loading="lazy" class="media-zoom size-full object-cover" />
-        <figcaption class="type-headline pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink-950/90 to-transparent p-7 pt-16 text-white">Celebración del campeonato</figcaption>
+      <figure data-reveal class="grid aspect-[4/3] place-items-center overflow-hidden rounded-4xl bg-stone-100 p-10">
+        <Img src="img/escudo.png" sizes="280px" alt="Escudo de Fútbol 7 del Capítulo Cantera" loading="lazy" class="max-h-full max-w-[280px] object-contain drop-shadow-xl" />
       </figure>
-      <figure data-reveal data-delay="80" class="grid aspect-[4/3] place-items-center overflow-hidden rounded-4xl bg-stone-100 p-10">
-        <img src="img/escudo.png" alt="Escudo de Fútbol 7 del Capítulo Cantera" loading="lazy" class="max-h-full max-w-[280px] object-contain drop-shadow-xl" />
+      <figure data-reveal data-delay="80" class="group relative aspect-[4/3] cursor-zoom-in overflow-hidden rounded-4xl shadow-(--shadow-raised) transition-shadow duration-300 hover:shadow-(--shadow-float)" data-press="0.985" data-lightbox-src={full('img/campeonato2025-1.jpg')} data-lightbox-title="Celebración del Campeonato">
+        <Img src="img/campeonato2025-1.jpg" sizes="(min-width: 768px) 50vw, 100vw" alt="Celebración del Campeonato" loading="lazy" class="media-zoom size-full object-cover" />
+        <figcaption class="type-headline pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink-950/90 to-transparent p-7 pt-16 text-white">Celebración del campeonato</figcaption>
       </figure>
     </div>
   </section>

@@ -1,4 +1,6 @@
 ---
+import Img from '../components/Img.astro';
+import { full } from '../lib/images';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import PageHero from '../components/PageHero.astro';
@@ -18,8 +20,8 @@ const pillars = [
     <SectionHeader eyebrow="Pilares de nuestra acción" title="Cuatro áreas que definen nuestro compromiso" text="Desarrollo y la forma en que vivimos los principios DeMolay." />
     <div class="mt-12 grid gap-6 md:mt-16 md:grid-cols-2">
       {pillars.map((p, i) => (
-        <article data-reveal data-delay={i * 80} class="group relative isolate flex min-h-[30rem] cursor-zoom-in overflow-hidden rounded-4xl shadow-(--shadow-raised) transition-shadow duration-300 hover:shadow-(--shadow-float)" data-press="0.985" data-lightbox-src={p.img} data-lightbox-title={p.alt}>
-          <img src={p.img} alt={p.alt} loading="lazy" class="media-zoom absolute inset-0 -z-10 size-full object-cover" />
+        <article data-reveal data-delay={i * 80} class="group relative isolate flex min-h-[30rem] cursor-zoom-in overflow-hidden rounded-4xl shadow-(--shadow-raised) transition-shadow duration-300 hover:shadow-(--shadow-float)" data-press="0.985" data-lightbox-src={full(p.img)} data-lightbox-title={p.alt}>
+          <Img src={p.img} alt={p.alt} sizes="(min-width: 768px) 50vw, 100vw" loading="lazy" class="media-zoom absolute inset-0 -z-10 size-full object-cover" />
           <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink-950 via-ink-950/45 to-transparent"></div>
           <div class="flex w-full flex-col justify-end gap-4 p-8 text-white md:p-10">
             <span class="icon-tile material-light grid size-12 place-items-center rounded-2xl"><Icon name={p.icon} class="size-6" /></span>

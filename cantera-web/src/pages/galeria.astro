@@ -1,4 +1,6 @@
 ---
+import Img from '../components/Img.astro';
+import { full } from '../lib/images';
 import Base from '../layouts/Base.astro';
 import Carousel from '../components/Carousel.astro';
 import PageHero from '../components/PageHero.astro';
@@ -16,9 +18,9 @@ import { leaders, honorary } from '../data/site';
     <div class="mt-12 md:mt-16">
       <Carousel label="Past Maestres Consejeros" trackClass="gap-8 px-5 scroll-px-5 md:px-[max(2rem,calc((100%-80rem)/2+2rem))] md:scroll-px-[max(2rem,calc((100%-80rem)/2+2rem))]">
         {leaders.map((l) => (
-          <article class="spot group w-[78vw] max-w-[360px] cursor-zoom-in rounded-4xl md:w-[340px]" data-lightbox-src={l.img} data-lightbox-title={`${l.name} - ${l.period}`}>
+          <article class="spot group w-[78vw] max-w-[360px] cursor-zoom-in rounded-4xl md:w-[340px]" data-lightbox-src={full(l.img)} data-lightbox-title={`${l.name} - ${l.period}`}>
             <div class="relative aspect-[3/4] overflow-hidden rounded-4xl bg-stone-900 shadow-(--shadow-raised) ring-1 ring-ink-950/5">
-              <img src={l.img} alt={l.name} loading="lazy" class="media-zoom size-full object-cover grayscale" />
+              <Img src={l.img} sizes="(min-width: 768px) 340px, 78vw" alt={l.name} loading="lazy" class="media-zoom size-full object-cover grayscale" />
               <div class="absolute inset-0 bg-gradient-to-t from-ink-950 via-transparent to-transparent"></div>
               <span class="eyebrow absolute bottom-6 left-6 text-brand-300">{l.period}</span>
             </div>
@@ -37,9 +39,9 @@ import { leaders, honorary } from '../data/site';
     <div class="mt-12 md:mt-16">
       <Carousel label="Hermanos Honoríficos" trackClass="gap-8 px-5 scroll-px-5 md:px-[max(2rem,calc((100%-80rem)/2+2rem))] md:scroll-px-[max(2rem,calc((100%-80rem)/2+2rem))]" tone="dark">
         {honorary.map((h) => (
-          <article class="spot group w-[80vw] max-w-[400px] cursor-zoom-in rounded-4xl md:w-[380px]" data-lightbox-src={h.img} data-lightbox-title={h.name}>
+          <article class="spot group w-[80vw] max-w-[400px] cursor-zoom-in rounded-4xl md:w-[380px]" data-lightbox-src={full(h.img)} data-lightbox-title={h.name}>
             <div class="relative aspect-[4/5] overflow-hidden rounded-4xl bg-stone-900 ring-1 ring-white/10">
-              <img src={h.img} alt={h.name} loading="lazy" class="media-zoom size-full object-cover grayscale" />
+              <Img src={h.img} sizes="(min-width: 768px) 380px, 80vw" alt={h.name} loading="lazy" class="media-zoom size-full object-cover grayscale" />
               <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink-950 to-transparent p-6 pt-20">
                 <p class="eyebrow leading-relaxed text-brand-300">{h.role}</p>
               </div>

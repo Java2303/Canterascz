@@ -1,4 +1,6 @@
 ---
+import Img from '../components/Img.astro';
+import { full } from '../lib/images';
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import Carousel from '../components/Carousel.astro';
@@ -20,7 +22,7 @@ const facts = [
   <!-- Portada -->
   <section class="relative isolate flex min-h-[92dvh] items-end overflow-hidden text-white">
     <div class="absolute inset-0 -z-10 overflow-hidden">
-      <img src="img/reunion.jpg" alt="Jóvenes de Cantera en una reunión solemne" class="absolute inset-0 size-full scale-110 object-cover" data-parallax />
+      <Img src="img/reunion.jpg" sizes="100vw" loading="eager" fetchpriority="high" alt="Jóvenes de Cantera en una reunión solemne" class="absolute inset-0 size-full scale-110 object-cover" data-parallax />
       <div class="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/55 to-brand-700/30"></div>
       <div class="absolute inset-0 bg-gradient-to-r from-ink-950/80 via-transparent to-transparent"></div>
     </div>
@@ -97,7 +99,7 @@ const facts = [
       </div>
       <div data-reveal class="relative">
         <div class="absolute -right-10 -top-10 size-72 rounded-full bg-brand-500/25 blur-3xl"></div>
-        <img src="img/demolay-bolivia-2.jpg" alt="Reunión de DeMolay" loading="lazy" class="relative aspect-[4/5] w-full rounded-4xl object-cover shadow-2xl ring-1 ring-white/10" />
+        <Img src="img/demolay-bolivia-2.jpg" sizes="(min-width: 768px) 50vw, 100vw" alt="Reunión de DeMolay" loading="lazy" class="relative aspect-[4/5] w-full rounded-4xl object-cover shadow-2xl ring-1 ring-white/10" />
       </div>
     </div>
   </section>
@@ -125,8 +127,8 @@ const facts = [
     <div class="mx-auto mt-12 max-w-7xl px-5 md:mt-16 md:px-8">
       <Carousel label="DeMolay en Santa Cruz" trackClass="gap-5 md:grid md:grid-cols-3 md:gap-6 md:overflow-visible" hideControlsOnDesktop>
         {santaCruzPhotos.map((p) => (
-          <figure class="group relative aspect-[4/5] w-[84vw] max-w-[440px] shrink-0 cursor-zoom-in snap-start overflow-hidden rounded-4xl shadow-(--shadow-raised) md:w-auto md:max-w-none" data-lightbox-src={p.src} data-lightbox-title={p.title}>
-            <img src={p.src} alt={p.alt} loading="lazy" class="media-zoom size-full object-cover" />
+          <figure class="group relative aspect-[4/5] w-[84vw] max-w-[440px] shrink-0 cursor-zoom-in snap-start overflow-hidden rounded-4xl shadow-(--shadow-raised) md:w-auto md:max-w-none" data-lightbox-src={full(p.src)} data-lightbox-title={p.title}>
+            <Img src={p.src} sizes="(min-width: 768px) 33vw, 84vw" alt={p.alt} loading="lazy" class="media-zoom size-full object-cover" />
             <figcaption class="type-headline pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink-950/90 to-transparent p-7 pt-16 text-white">{p.title}</figcaption>
           </figure>
         ))}

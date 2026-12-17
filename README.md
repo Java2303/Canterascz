@@ -45,8 +45,9 @@
 .github/workflows/deploy.yml  # Build y despliegue automático a GitHub Pages
 docs/banner.svg               # Banner de este README
 cantera-web/                  # El sitio (única fuente)
-├── public/img/          # Fotos y logos (se sirven tal cual)
+├── public/img/          # logo.png y video (se sirven tal cual)
 ├── src/
+│   ├── assets/img/      # Fotos: Astro genera WebP en varios anchos (srcset) con <Img>
 │   ├── components/      # Header, Footer, Carousel, PageHero, Icon…
 │   ├── data/site.ts     # Contenido: líderes, honoríficos, virtudes, enlaces
 │   ├── layouts/Base.astro
