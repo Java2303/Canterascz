@@ -8,9 +8,10 @@ const milestones = [
   { year: 'Gestión I/2016', text: 'Victoria en una final cargada de intensidad y honor.' },
   { year: 'Gestión II/2016', text: 'Consolidación del bicampeonato frente a un rival destacado.' },
   { year: 'Gestión II/2025', text: 'Un equipo invicto que ganó la final 3-0, demostrando un nivel de juego excepcional.' },
+  { year: 'Gestión II/2026', text: 'Un nuevo título que suma la cuarta estrella a nuestro escudo y confirma el tetracampeonato.' },
 ];
 ---
-<Base title="Campeonato de Fútbol 7" description="La historia del equipo de fútbol 7 del Capítulo Cantera #75024: bicampeonato y tricampeonato invicto.">
+<Base title="Campeonato de Fútbol 7" description="La historia del equipo de fútbol 7 del Capítulo Cantera #75024: bicampeonato, tricampeonato invicto y tetracampeonato en la gestión II/2026.">
   <PageHero eyebrow="Campeonato de fútbol 7" title="Gloria en la cancha" text="La historia de un equipo forjado en hermandad, disciplina y una racha de victorias que define nuestro espíritu." image="img/ultimo-campeonato-1.jpg" alt="Equipo de Cantera celebrando en el campo" position="center 30%" />
 
   <!-- Legado -->
@@ -18,7 +19,7 @@ const milestones = [
     <SectionHeader eyebrow="Nuestro legado" title="Un legado de campeones" />
     <div class="type-lede space-y-6 text-ink-600">
       <p data-reveal>A lo largo de su historia, el Capítulo Cantera no solo ha destacado por su labor formativa, sino también por su espíritu competitivo. Nuestros hermanos han demostrado que los principios DeMolay también se viven en la cancha, a través del trabajo en equipo, la disciplina y el esfuerzo.</p>
-      <p data-reveal data-delay="80">Este espíritu nos llevó a consagrarnos como bicampeones del Torneo Deportivo DeMolay en 2016 y a una victoria aplastante en la gestión II/2025, consiguiendo el tricampeonato de forma invicta.</p>
+      <p data-reveal data-delay="80">Este espíritu nos llevó a consagrarnos como bicampeones del Torneo Deportivo DeMolay en 2016 y a una victoria aplastante en la gestión II/2025, consiguiendo el tricampeonato de forma invicta. En la gestión II/2026 volvimos a levantar la copa y sumamos nuestra cuarta estrella.</p>
     </div>
   </section>
 
@@ -46,8 +47,8 @@ const milestones = [
   <!-- Hitos: línea de tiempo -->
   <section class="bg-ink-950 py-24 text-white md:py-32">
     <div class="mx-auto max-w-7xl px-5 md:px-8">
-      <SectionHeader eyebrow="Hitos inolvidables" title="Tres momentos que nos definen" tone="dark" />
-      <ol class="relative mt-12 grid gap-6 md:mt-16 md:grid-cols-3">
+      <SectionHeader eyebrow="Hitos inolvidables" title="Cuatro momentos que nos definen" tone="dark" />
+      <ol class="relative mt-12 grid gap-6 md:mt-16 md:grid-cols-2 lg:grid-cols-4">
         {milestones.map((m, i) => (
           <li data-reveal data-delay={i * 80} class="card-dark relative p-8 md:p-10">
             <span class="mb-8 grid size-12 place-items-center rounded-2xl bg-brand-500 text-white"><Icon name="Trophy" class="size-6" /></span>
@@ -64,8 +65,12 @@ const milestones = [
 
   <!-- Símbolos -->
   <section class="mx-auto max-w-7xl px-5 py-24 md:px-8 md:py-32">
-    <SectionHeader eyebrow="Símbolos de nuestra pasión" title="Nuestro escudo" text="Tres estrellas por nuestros campeonatos, la cruz de la Orden y los colores que defendemos con honor." />
+    <SectionHeader eyebrow="Símbolos de nuestra pasión" title="Nuestro escudo" text="Cuatro estrellas por nuestros campeonatos, la cruz de la Orden y los colores que defendemos con honor." />
     <div class="mt-12 grid gap-6 md:mt-16 md:grid-cols-2">
+      <figure data-reveal class="group relative aspect-[3/2] cursor-zoom-in overflow-hidden rounded-4xl shadow-(--shadow-raised) transition-shadow duration-300 hover:shadow-(--shadow-float) md:col-span-2" data-press="0.985" data-lightbox-src="img/campeonato2026-gol.jpg" data-lightbox-title="Campeonato Gestión II/2026">
+        <img src="img/campeonato2026-gol.jpg" alt="Jugador de Cantera, número 11, anotando un gol en el campeonato de la gestión II/2026" loading="lazy" class="media-zoom size-full object-cover" />
+        <figcaption class="type-headline pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink-950/90 to-transparent p-7 pt-16 text-white">Campeones gestión II/2026</figcaption>
+      </figure>
       <figure data-reveal class="group relative aspect-[4/3] cursor-zoom-in overflow-hidden rounded-4xl shadow-(--shadow-raised) transition-shadow duration-300 hover:shadow-(--shadow-float)" data-press="0.985" data-lightbox-src="img/campeonato2025-1.jpg" data-lightbox-title="Celebración del Campeonato">
         <img src="img/campeonato2025-1.jpg" alt="Celebración del Campeonato" loading="lazy" class="media-zoom size-full object-cover" />
         <figcaption class="type-headline pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink-950/90 to-transparent p-7 pt-16 text-white">Celebración del campeonato</figcaption>
